@@ -1853,6 +1853,7 @@ One command. A short, descriptive name. Zero copy-pasting.
 - [tab-title (trystan2k)](https://github.com/trystan2k/zsh-tab-title) - Set the terminal tab title according to current directory or running process. Forked from [termsupport.zsh](https://github.com/ohmyzsh/ohmyzsh/blob/master/lib/termsupport.zsh).
 - [tailf](https://github.com/rummik/zsh-tailf) - Adds `tailf` function with prefixed newlines instead of trailing newlines.
 - [take](https://github.com/amyreese/zsh-take) - Replicates `take` from [oh-my-zsh](https://ohmyz.sh/).
+- [talk2term](https://github.com/ProDevs-Kol/zsh-talk2term) - Use plain English in your terminal — and let AI convert it to safe, executable shell commands.
 - [tasko](https://github.com/knid/tasko) - Allows you to annotate [TaskWarrior](https://github.com/GothenburgBitFactory/taskwarrior) tasks.
 - [telepresence](https://github.com/alexgervais/telepresence-ps1) - Add the current [Telepresence](https://www.telepresence.io/) connection status and context to your ZSH prompt.
 - [temperatures](https://github.com/groberth/temperatures-zsh) - A lightweight, zero-dependency plugin that shows your machine’s CPU and (optionally) GPU temperatures directly in your ZSH prompt. Originally designed for Raspberry Pi but works on any Linux system exposing `/sys/class/thermal/`.
@@ -2365,6 +2366,7 @@ These plugins add tab completions without adding extra functions or aliases.
 - [alarangeiras](https://github.com/alarangeiras/alarangeiras-zsh-theme/) - Minimalist theme with `git` status decorations.
 - [ale](https://github.com/alepimentel/ale-zsh) - Based on the fino theme. Includes `git`, `virtualenv` and `node` status decorations.
 - [alesrosina](https://github.com/alesrosina/oh-my-zsh-alesrosina-theme) - Includes decorators for `git` information, current directory and the last command's return status.
+- [alev](https://github.com/ljgonzalez1/alev-zsh) - Based on alepimentel's [ale](https://github.com/alepimentel/ale-zsh) theme. Includes decorators for user@hostname, current directory, `git` information, last command exit code, status indicators for root and ssh connection, and active virtual environments.
 - [alien-minimal](https://github.com/eendroroy/alien-minimal) - Minimalist ZSH theme with `git` status displayed.
 - [alien](https://github.com/eendroroy/alien) - Powerline-esque ZSH theme that shows `git` decorations and the exit code of the last command. Faster than many other prompts because it determines the `git` decorations asynchronously in a background process.
 - [almel](https://github.com/Ryooooooga/almel) - Inspired by [agnoster](https://github.com/agnoster/agnoster-zsh-theme), written in Rust. Includes `git` status, user@host, last command exit status and working directory decorations
@@ -3240,6 +3242,7 @@ These plugins add tab completions without adding extra functions or aliases.
 - [ssfprompt](https://github.com/hugoh/zsh-ssfprompt) - Simple, slim, fast. Includes `ssh`, virtualenv and vcs decorations.
 - [staples](https://github.com/dersam/staples) - Based on [bureau](https://github.com/isqua/bureau), displays `user@host` if connected through SSH.
 - [starboy](https://github.com/prdpx7/Starboy) - A simple theme.
+- [starchip](https://github.com/hong4rc/starchip) - Written in Rust. Fast- it shows at once and never makes you wait for `git`: the directory and branch draw in about 2 ms, and the git status and tool versions fill in a moment later from a background process. A theme is a short file, and your own config only lists what you change.
 - [starship (wintermi)](https://github.com/wintermi/zsh-starship) - A simple plugin to use the Starship prompt, along with a powerline theme.
 - [starship](https://starship.rs/) - Minimal, fast, extremely customizable. See [starship-studio](https://github.com/felipecm-br/starship-studio) for easier customization.
 - [starship2k](https://github.com/2KAbhishek/starship2k) - Includes powerline support, multiple languages and a multiline prompt. Includes a decorator for `git` status.
