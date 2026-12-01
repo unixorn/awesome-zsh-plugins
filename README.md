@@ -781,6 +781,7 @@ This section is for full setup dropins - they aren't frameworks, but they're not
 ### Raw ZSH
 
 - [KronuZSH](https://github.com/Kronuz/KronuZSH) - An opinionated, complete ZSH configuration—not a plugin intended to be sourced into an existing framework. It installs the standard ZSH runcoms and owns the shell options, history, completion, keybindings, plugins, and prompt they load.
+- [ZSH Productivity Guide: Aliases, Functions, Plugins, Prompt and History (with a Ready .zshrc)](https://github.com/Ralpberry-Labs/zsh-productivity) - zsh-productivity is a practical guide to making the Z shell (ZSH) fast and pleasant, plus a ready-to-use .zshrc that starts in about 20 ms without any framework. It covers the options that matter, shared and searchable history, smart tab completion, key bindings, aliases (including ZSH-only global and suffix aliases), a set of tested shell functions, the best ZSH plugins and plugin managers, prompt choices like Starship, glob qualifiers and parameter expansion tricks, modern CLI tools (fzf, zoxide, eza, bat, atuin), and how to profile a slow shell.
 
 ### zgenom
 
