@@ -781,6 +781,7 @@ This section is for full setup dropins - they aren't frameworks, but they're not
 ### Raw ZSH
 
 - [KronuZSH](https://github.com/Kronuz/KronuZSH) - An opinionated, complete ZSH configuration—not a plugin intended to be sourced into an existing framework. It installs the standard ZSH runcoms and owns the shell options, history, completion, keybindings, plugins, and prompt they load.
+- [ZSH Productivity Guide: Aliases, Functions, Plugins, Prompt and History (with a Ready .zshrc)](https://github.com/Ralpberry-Labs/zsh-productivity) - zsh-productivity is a practical guide to making the Z shell (ZSH) fast and pleasant, plus a ready-to-use .zshrc that starts in about 20 ms without any framework. It covers the options that matter, shared and searchable history, smart tab completion, key bindings, aliases (including ZSH-only global and suffix aliases), a set of tested shell functions, the best ZSH plugins and plugin managers, prompt choices like Starship, glob qualifiers and parameter expansion tricks, modern CLI tools (fzf, zoxide, eza, bat, atuin), and how to profile a slow shell.
 
 ### zgenom
 
@@ -1583,6 +1584,7 @@ If you're looking for a new font to use, check out [www.codingfont.com](https://
 - [oh-my-tmux-manager](omt-manager) - Lets you easily manage your `tmux` configurations.
 - [ohmyai](https://github.com/briques/ohmyai-zsh) - AI-powered command suggestions for Zsh. Type what you want to do, press the hotkey, and get shell command suggestions from OpenAI.
 - [ollama](https://github.com/plutowang/zsh-ollama-command) - Integrates the OLLAMA AI model with [fzf](https://github.com/junegunn/fzf) to provide intelligent command suggestions based on user input requirements.
+- [omp](https://github.com/sternenfluss/omp-zsh) - command integration and session-aware Starship prompt indicator for [Oh My Pi](https://omp.sh/). Includes [fzf](https://github.com/junegunn/fzf) pickers, inline tool approvals and a session-aware starship prompt indicator.
 - [omz-full-autoupdate](https://github.com/Pilaton/OhMyZsh-full-autoupdate) - Automatically update [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) plugins and themes.
 - [omz-git](https://github.com/aeons/omz-git) - [Oh-My-ZSH](https://ohmyz.sh/)'s [git](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/git) plugin re-packaged to be standalone.
 - [omz-themes-standalone](https://github.com/zshzoo/omz-themes-standalone) - Gives you the [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) themes without requiring everything else that comes with [Oh-My-ZSH](https://ohmyz.sh/).
@@ -2756,7 +2758,7 @@ These plugins add tab completions without adding extra functions or aliases.
 - [illusion](https://github.com/shabane/illusion) - Includes username, current working directory, `git` status and last command status decorators.
 - [illuvia-gitster](https://github.com/lopezator/lluvia-gitster) - Fork of [ergenekonyigit/lambda-gitster](https://github.com/ergenekonyigit/lambda-gitster) with spacing improvements and an updated icon. Includes `git` status information.
 - [imp](https://github.com/igormp/Imp) - Based on [zork](https://github.com/Bash-it/bash-it/wiki/Themes#zork) and optimized for dark backgrounds.
-- [Imperium](https://github.com/Hardcore-lab/zsh-theme-warhammer40k) - Warhammer 40,000-inspired two-line ZSH theme with Git status, command timing, exit-code alerts, and a compact prompt in terminal history.
+- [Imperium](https://github.com/Hardcore-lab/zsh-theme-warhammer40k) - Warhammer 40,000-inspired two-line ZSH theme with decorators for `git` status, command timing, exit-code alerts, and a compact prompt in terminal history.
 - [imranic](https://github.com/alimranahmed/zsh-imranic-themes) - Minimalist theme with decorators for `git` status, python virtualenv, rvm ruby version, conda version, kube status,  and current directory.
 - [infernus](https://github.com/jshiell/infernus-zsh-theme) - Minimalist theme, better on dark backgrounds.
 - [infinite](https://github.com/The-Infinitys/zsh-infinite) - A highly customizable and dynamic ZSH theme written in Rust. Infinite offers a powerful CLI tool to manage your ZSH prompt's appearance, allowing for dynamic content, sophisticated coloring, and unique visual separators.
