@@ -850,7 +850,6 @@ If you're looking for a new font to use, check out [www.codingfont.com](https://
 - [ZSH Setup by Easy-Cloud-in](https://github.com/Easy-Cloud-in/zsh-setup) - A powerful Zsh environment setup with Oh My Posh themes, essential plugins, and advanced search capabilities. This repository provides scripts to automatically configure your terminal with modern features and aesthetics. Requires a Debian or Ubuntu based system.
 - [ZSH tips by Christian Schneider](http://strcat.de/zsh/#tipps) - An exhaustive list of ZSH tips by Christian Schneider.
 - [ZSH Unplugged](https://github.com/mattmc3/zsh_unplugged) - Good resource if you want to eliminate using a framework but still easily use plugins.
-- [zsh-productivity](https://github.com/Ralpberry-Labs/zsh-productivity) - Framework-free `.zshrc` with shared history, completion, key bindings, tested shell functions, fzf, zoxide and startup-time tips.
 
 ### Antigen
 
