@@ -31,6 +31,7 @@ A collection of ZSH frameworks, plugins, tutorials & themes inspired by the vari
   - [dotzsh](#dotzsh)
   - [fresh](#fresh)
   - [gh-source](#gh-source)
+  - [immunity](#immunity)
   - [lazy.zsh](#lazyzsh)
   - [miniplug](#miniplug)
   - [oh-my-zsh](#oh-my-zsh)
@@ -236,6 +237,22 @@ A minimalist ZSH plugin manager.
 ![GitHub last commit](https://img.shields.io/github/last-commit/Yarden-zamir/gh-source) ![GitHub Repo stars](https://img.shields.io/github/stars/Yarden-zamir/gh-source)
 
 **gh-source** is a plugin manager for people who don't like plugin managers. It's a simple shell function that downloads and installs plugins from GitHub as part of the sourcing step. It's designed to be used with `zsh`, but it should work with any shell.
+
+### [immunity](https://github.com/wispsy/immunity)
+![GitHub last commit](https://img.shields.io/github/last-commit/wispsy/immunity) ![GitHub Repo stars](https://img.shields.io/github/stars/wispsy/immunity)
+
+**Immunity** is an ahead-of-time (AOT) compiled Zsh plugin manager written in Python.
+
+It combines Python's rich concurrency ecosystem (`asyncio`) for parallel cloning, updates, and lock resolution while keeping Python out of the shell startup path. Instead of executing Python each time an interactive shell launches, Immunity compiles your plugins into a single, clean static `.zsh` script sourced directly by your shell.
+
+**Key Features**
+
+- **Ahead-of-Time (AOT) Compilation**: Zsh sources the generated `.zsh` script directly.
+- **Concurrent Git Operations**: Parallel shallow cloning and rebase pulls via `asyncio`.
+- **Standards Compliant**: Full support for Zsh plugin standards (`.plugin.zsh`, `init.zsh`, themes, autoload/completions directories).
+- **Deterministic Lockfiles**: Generates `plugins.lock.json` recording commit SHAs so installations can select the same plugin revisions.
+- **Zero Runtime Dependencies**: Written entirely with Python's standard library. No third-party packages required.
+- **Flexible Directives**: Supports branch/tag pinning (`@v1.0.0`), subpaths (`path:subdir`), deferral (`defer:2`), custom entrypoints (`pick:init.zsh`), and completions (`kind:fpath`).
 
 ### [lazy.zsh](https://github.com/stanleyndachi/lazy.zsh)
 ![GitHub last commit](https://img.shields.io/github/last-commit/stanleyndachi/lazy.zsh) ![GitHub Repo stars](https://img.shields.io/github/stars/stanleyndachi/lazy.zsh)
