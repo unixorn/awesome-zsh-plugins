@@ -2716,6 +2716,7 @@ These plugins add tab completions without adding extra functions or aliases.
 - [gk3000](https://github.com/gk3000/gk3000-oh-my-zsh-theme) - Includes `git` status decorations and full path to current directory.
 - [glider](https://github.com/MrRedacted/zsh-glider) - Based on [strug](https://github.com/triplepointfive/oh-my-zsh/blob/master/themes/strug.zsh-theme). Includes decorators for `git` status, username, hostname and current directory.
 - [glimmer](https://github.com/martnu/glimmer) - Includes `git` branch, time and user@host decorators.
+- [glintline](https://github.com/yshaish1/glintline) - A two-line ZSH prompt with a glint of color, plus matching themes for your terminal. Includes decorators for current directory, `git` status, python venv, user@host when using an `ssh` connection and the exit status of the last command.
 - [gn-z11](https://github.com/xxidbr9/zsh_GN-z11-theme) - Includes decorators for `git` status and the last command's exit status.
 - [gndx](https://github.com/gndx/gndx-zsh-theme) - Includes `git` status, hostname, directory and last command exit status decorations.
 - [gnrnzh](https://github.com/PaoloneM/gnrnzh-zsh-theme) - Customization of [gnzh.zsh-theme](https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/gnzh.zsh-theme) from oh-my-zsh.
