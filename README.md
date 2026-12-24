@@ -1060,6 +1060,7 @@ If you're looking for a new font to use, check out [www.codingfont.com](https://
 - [cage](https://github.com/matijaoe/cage.plugin.zsh) - Adds command for [age](https://github.com/FiloSottile/age). It encrypts a plain file with a passphrase, decrypts an age file, and works out which from the file's own header.
 - [calc (arzzen)](https://github.com/arzzen/calc.plugin.zsh) - A calculator for ZSH.
 - [calc (sam-programs)](https://github.com/Sam-programs/zsh-calc) - Allows you to run math calculations with no prefixes.
+- [calcium](https://github.com/Samsu-F/zsh-calcium) - Lets you type = `2 * (3 + 4)` at the prompt and get an answer, without quoting the expression yourself. The calculation is done by an external program, either `qalc` or `numbat`.
 - [calibre-zaw-source](https://github.com/junkblocker/calibre-zaw-source) - [Calibre - E-book management](https://calibre-ebook.com/) source for [zaw](https://github.com/zsh-users/zaw)
 - [caniuse](https://github.com/walesmd/caniuse.plugin.zsh) - Add [Can I Use](https://caniuse.com) support to ZSH.
 - [caper-bush](https://github.com/kobylinski/caper-bush) - Enhances Git's tab autocomplete by using AI to generate concise, context-aware summaries of staged changes for thoughtful commit messages. Requires and OpenAI key, `jq` and `yq`.
