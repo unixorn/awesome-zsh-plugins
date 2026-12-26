@@ -129,6 +129,8 @@ A collection of ZSH frameworks, plugins, tutorials & themes inspired by the vari
 
 *Please read the [Contributing Guidelines](Contributing.md) before contributing.*
 
+You can also [search this list's GitHub repositories](https://browseawesome.com/lists/awesome-zsh-plugins/) and filter them by language or last update.
+
 ## Disclaimer
 
 While I have done my best to not add entries with embedded malicious code, I don't have the time to sift through the source of every entry in the list. _Use items from this list at your own risk_.
