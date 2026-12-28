@@ -48,6 +48,7 @@ A collection of ZSH frameworks, plugins, tutorials & themes inspired by the vari
   - [toasty](#toasty)
   - [usepkg](#usepkg)
   - [uz](#uz)
+  - [wayu](#wayu)
   - [x-cmd](#x-cmd)
   - [xc-manager](#xc-manager)
   - [yazt](#yazt)
@@ -403,6 +404,29 @@ Pros:
  ![GitHub Repo stars](https://img.shields.io/github/stars/maxrodrigo/uz)
 
 **uz** is a micro plugin manager for ZSH
+
+### [wayu](https://github.com/dvrd/wayu)
+![GitHub last commit](https://img.shields.io/github/last-commit/dvrd/wayud)
+ ![GitHub Repo stars](https://img.shields.io/github/stars/dvrd/wayud)
+
+A native shell and shell configuration manager written in [Odin](https://odin-lang.org/). Manages PATH entries, aliases, environment variables, completions, and backups across Bash, Zsh, and Fish.
+
+* Multi-shell -- Automatic Bash/ZSH/Fish detection with shell-specific config files
+* Native shell -- Run wayu for interactive editing, history, and directory jumps
+* PATH management -- Keyed entries in `entries.json` with deduplication and validation
+* Alias & constants -- Add, remove, list with input validation and reserved word checking
+* Fuzzy matching -- Smart search with acronym support (e.g., faak → `FIREWORKS_AI_API_KEY`)
+* Completions -- Manage shell completion scripts (ZSH, Bash, Fish)
+* Plugin management -- Install, enable/disable, and prioritize shell plugins with dependency resolution
+* Built-in autosuggestions -- opt-in fish-like history suggestions for ZSH ([autosuggest] enabled = true), without wrapping every `zle` widget like the zsh-autosuggestions plugin
+* Built-in syntax highlighting colors commands as you type in ZSH and the native Wayu shell. Enable it with [settings] highlight = true and customize colors with highlight_styles.
+* Functions and scripts -- shell functions (wayu function, sourced at startup) and standalone executables in any language (wayu script: swift compiled, python/ruby/node/bun/shells/... linked) on `PATH`; existing scripts can be imported
+* Backup & restore -- Up to five distinct restore points per backed-up file
+* Shared shell entries -- Use the same `PATH` entries, aliases and constants in Bash, Zsh, and Fish
+* Plugin reconstruction -- Restore missing checkouts from synced metadata, preserving recorded revisions and settings
+* Dry-run mode -- Preview any change before applying it
+* Scriptable -- BSD sysexits.h exit codes and explicit confirmation for destructive changes
+* Standalone core -- No interpreter required for the CLI; plugins use `git`, and scripts use their language's interpreter or compiler*
 
 ### [x-cmd](https://github.com/x-cmd/x-cmd)
 ![GitHub last commit](https://img.shields.io/github/last-commit/x-cmd/x-cmd)
