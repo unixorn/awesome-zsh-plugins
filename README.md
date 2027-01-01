@@ -32,6 +32,7 @@ A collection of ZSH frameworks, plugins, tutorials & themes inspired by the vari
   - [fresh](#fresh)
   - [gh-source](#gh-source)
   - [immunity](#immunity)
+  - [ish](#ish)
   - [lazy.zsh](#lazyzsh)
   - [miniplug](#miniplug)
   - [oh-my-zsh](#oh-my-zsh)
@@ -254,6 +255,11 @@ It combines Python's rich concurrency ecosystem (`asyncio`) for parallel cloning
 - **Deterministic Lockfiles**: Generates `plugins.lock.json` recording commit SHAs so installations can select the same plugin revisions.
 - **Zero Runtime Dependencies**: Written entirely with Python's standard library. No third-party packages required.
 - **Flexible Directives**: Supports branch/tag pinning (`@v1.0.0`), subpaths (`path:subdir`), deferral (`defer:2`), custom entrypoints (`pick:init.zsh`), and completions (`kind:fpath`).
+
+### [ish](https://github.com/ivangsm/ish)
+![GitHub last commit](https://img.shields.io/github/last-commit/ivangsm/ish) ![GitHub Repo stars](https://img.shields.io/github/stars/ivangsm/ish)
+
+**ish** brings a `git`-aware prompt, history-based suggestions, syntax highlighting, and optional plugin management to ZSH. Written in Blood, it integrates with ZSH's editor and completion system. Suggestions run locally. It uses `git` to download any plugins you choose to install.
 
 ### [lazy.zsh](https://github.com/stanleyndachi/lazy.zsh)
 ![GitHub last commit](https://img.shields.io/github/last-commit/stanleyndachi/lazy.zsh) ![GitHub Repo stars](https://img.shields.io/github/stars/stanleyndachi/lazy.zsh)
